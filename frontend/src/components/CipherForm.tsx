@@ -18,8 +18,10 @@ const CipherForm = () => {
 
       if (mode === "encode") {
         setEncoded(response.data.encoded);
+        setDecoded("");
       } else {
         setDecoded(response.data.decoded);
+        setEncoded("");
       }
     } catch (e) {
       alert("Error send!");
